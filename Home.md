@@ -4,10 +4,10 @@
 
 ## Fakultet elektrotehnike u računarstva
 
-## Platforma za volontiranje - Volontiraj s nama
+# Platforma za volontiranje - Volontiraj s nama
 
-Tim: TG15.1
+### Tim: TG15.1
 
-Četvrta zona
+### Četvrta zona
 
-Nastavnik: Vlado Sruk
+### Nastavnik: Vlado Sruk
