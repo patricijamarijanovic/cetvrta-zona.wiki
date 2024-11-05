@@ -2,7 +2,7 @@
 
 ## Sveučilište u Zagrebu
 
-## Fakultet elektrotehnike u računarstva
+## Fakultet elektrotehnike i računarstva
 
 # Platforma za volontiranje - Volontiraj s nama
 
