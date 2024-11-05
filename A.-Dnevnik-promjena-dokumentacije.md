@@ -1,1 +1,2 @@
 etogac
+kak tabelu napravit 
