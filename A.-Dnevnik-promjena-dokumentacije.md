@@ -2,7 +2,7 @@
 |--------|-----------------------|----------|-----------|
 | 0.1    | Napravljen predložak  | J. Malić | 6.11.2024 |
 | 0.2    | Izrađeni opisi obrazaca uporabe i pripadajući UC dijagrami                  | V. Stanić, J. Malić     | 7.11.2024      |
-| Row 3  | Data                  | Data     | Data      |
+| 0.2    | Manje izmjene na obrascima uporabe                 | J. Malić     | 8.11.2024     |
 | Row 4  | Data                  | Data     | Data      |
 | Row 5  | Data                  | Data     | Data      |
 | Row 6  | Data                  | Data     | Data      |
