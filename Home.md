@@ -5,6 +5,8 @@
 ## Fakultet elektrotehnike i računarstva
 
 # Platforma za volontiranje - Volontiraj s nama
+<img width="324" alt="image" src="https://github.com/user-attachments/assets/1d3df5a8-7929-48fc-9769-9fb5a00b8d55">
+
 
 ##### Tim: TG15.1
 
