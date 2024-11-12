@@ -5,7 +5,7 @@
 | 0.2    | Manje izmjene na obrascima uporabe                 | J. Malić     | 8.11.2024     |
 | 0.3    | Dodani sekvencijski dijagrami  | J. Malić    | 10.11.2024     |
 | 0.4    | Naknadno dodani UC8 i F-027, ispravljeni dijagrami, te dodana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe    | J.Malić    | 12.11.2024     |
-|0.5  | Ispravljanje gramatičkih i pravopisnih pogrešaka, poboljšanja preglednost i čitkost   | J. Malić | 12.11.2024  |
+|0.5 | Ispravljanje gramatičkih i pravopisnih pogrešaka, unaprijeđenje preglednosti i čitkosti| J. Malić | 12.11.2024  |
 | Row 7  | Data                  | Data     | Data      |
 | Row 8  | Data                  | Data     | Data      |
 | Row 9  | Data                  | Data     | Data      |
