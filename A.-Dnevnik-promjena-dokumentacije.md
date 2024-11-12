@@ -4,7 +4,7 @@
 | 0.2    | Izrađeni opisi obrazaca uporabe i pripadajući UC dijagrami                  | V. Stanić, J. Malić     | 7.11.2024      |
 | 0.2    | Manje izmjene na obrascima uporabe                 | J. Malić     | 8.11.2024     |
 | 0.3    | Dodani sekvencijski dijagrami  | J. Malić    | 10.11.2024     |
-| Row 5  | Data                  | Data     | Data      |
+| 0.4  | Dodan naknadno UC8, ispravljeni dijagrami, te dodana provjera uključenosti ključnih funkcionalnosti u obrasce uporabe          | Data     | Data      |
 | Row 6  | Data                  | Data     | Data      |
 | Row 7  | Data                  | Data     | Data      |
 | Row 8  | Data                  | Data     | Data      |
