@@ -11,4 +11,4 @@
 |0.8  | Dodavanje dijagrama razreda i pripadajućeg opisa   | P. Marijanović     | 14.11.2024.      |
 | 0.9  | Dodavanje opisa arhitekture| M.Kekić| 14.11.2024. |
 | 0.10  | Dodani nedostaci: Opisi dijagrama obrazaca uporabe te izmijenjeni nazivi svih dijagrama | J. Malić     | 15.11.2024     |
-| 0.11 | Uređivanje prikaza aktivnosti grupe i ispravljanje pravopisnih grešaka| M. Kekić| 15.1.2024.|
+| 0.11 | Uređivanje prikaza aktivnosti grupe i ispravljanje pravopisnih i gramatičkih grešaka| M. Kekić| 15.1.2024.|
