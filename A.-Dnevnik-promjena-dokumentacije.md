@@ -18,4 +18,5 @@
 |0.13|Uređeni dijagrami i tablice baze podataka| M. Kekić|22.1.2025.|
 |0.14|Tri testna slučaja za komponente| V. Bogojević |22.1.2025.|
 |0.15|Tri testna slučaja za komponente| P. Marijanović|23.1.2025.|
+|0.16|Ažurirana Tablica aktivnosti| V. Bogojević |23.1.2025.|
 
