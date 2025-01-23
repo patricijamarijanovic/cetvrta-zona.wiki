@@ -78,5 +78,10 @@
 | Rad na frontendu                 |   20h        |             -           |     -         |       -     |        18h     |        8h      | -       |
 
 # Dijagram pregleda promjena
+Dijagram commitova za projekt.
+
+![Commits over time](https://github.com/user-attachments/assets/c237763a-352b-476d-aac0-3b89052bbcce)
 
 # Ključni izazovi i rješenja
+Ključni izazovi projekta uključivali su nedostatak iskustva s korištenim tehnologijama, probleme u timskoj komunikaciji i ograničen vremenski okvir. Rješenja su pronađena kroz intenzivno učenje tehnologija prilagođeno ulogama članova tima, poboljšanje komunikacije pod vodstvom voditeljice te učinkovito planiranje i raspodjelu zadataka. 
+Kroz rad na projektu stečeno je prvo iskustvo u vođenju opsežnog zadatka, razvijene su timske i tehničke vještine, a projekt je uspješno završen u zadanom roku.
