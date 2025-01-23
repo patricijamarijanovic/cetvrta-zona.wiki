@@ -78,7 +78,6 @@
 | Rad na frontendu                 |   20h        |             -           |     -         |       -     |        18h     |        8h      | -       |
 
 # Dijagram pregleda promjena
-Dijagram commitova za projekt.
 
 ![Commits over time](https://github.com/user-attachments/assets/c237763a-352b-476d-aac0-3b89052bbcce)
 
