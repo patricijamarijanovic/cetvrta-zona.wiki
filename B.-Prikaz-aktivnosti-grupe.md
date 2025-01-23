@@ -65,13 +65,13 @@
 | Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    -      |
 | Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     -    |
 | Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     -     |
-| Ispitivanje programskog rješenja |      3h         |              3h         |       3h      |       -          |      2h       |      2h       | -     |
+| Ispitivanje programskog rješenja |      3h         |              3h         |       3h      |       5h          |      2h       |      2h       | -     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     -     |
-| Puštanje u pogon                 |         -      |           -            |      -       |         12h       |       -      |     -        |     -    |
+| Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
 | Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       -    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
-| Rad na backendu                  |           -    |            18h           |      -       |          4h       |      -       |     -       |    -     |
+| Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
 | Izrada baze podataka             |         -      |             -          |      12h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
 | Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      -       |   1.5h     |
