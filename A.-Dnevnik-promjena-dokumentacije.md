@@ -16,5 +16,6 @@
 | 0.11 | Uređivanje prikaza aktivnosti grupe i ispravljanje pravopisnih i gramatičkih grešaka| M. Kekić| 15.11.2024.|
 |0.12|Uređeni nefunkcionalni zahtjevi| J. Mršo|15.1.2024.|
 |0.13|Uređeni dijagrami i tablice baze podataka| M. Kekić|22.1.2025.|
-|0.14|Tri testna slučaja za komponente| P. Marijanović|23.1.2025.|
+|0.14|Tri testna slučaja za komponente| V. Bogojević |22.1.2025.|
+|0.15|Tri testna slučaja za komponente| P. Marijanović|23.1.2025.|
 
