@@ -73,7 +73,7 @@ Drugi dio
 | Ispitivanje programskog rješenja |      5h         |              3h         |       5h      |       5h          |      2h       |      1h       | 3h     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     2h     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
-| Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
+| Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    0.5h      |
 | Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       1h    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
 | Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
