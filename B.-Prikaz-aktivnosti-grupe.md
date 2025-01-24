@@ -56,7 +56,7 @@ Drugi dio
 
 |                                  | Ivana Debeljak | Patricija Marijanović | Marta Kekić | Viktor Bogojević | Vito Stanić | Jakov Malić | Jakov Mršo |
 | -------------------------------- | ------------- | --------------------- | ----------- | ---------------- | ----------- | ----------- | ---------- |
-| Upravljanje projektom            |        7h       |        9h               |       2h      |      -           |      -       |     1h    |  1h      |
+| Upravljanje projektom            |        7h       |        15h               |       2h      |      -           |      -       |     1h    |  1h      |
 | Opis projektnog zadatka          |      -         |         -              |        -     |      -           |       -      |      -      |    3h  |
 | Funkcionalni zahtjevi            |       -        |          -             |        -     |      -           |       -      |     -        |   5h   |
 | Opis pojedinih obrazaca          |       -        |           -            |       -      |      -           |      2h       |      3h       |   -    |
@@ -64,19 +64,19 @@ Drugi dio
 | Sekvencijski dijagrami           |         -      |           -           |      -       |    0.5h           |        -     |       6h      |    -    |
 | Opis ostalih zahtjeva            |          -     |           -            |      -       |      -           |       -      |      -       |   1h     |
 | Arhitektura i dizajn sustava     |           -    |            -           |     4h        |      -           |      -       |      -       |     -    |
-| Baza podataka                    |      -         |            1h           |     9h        |       -          |     -        |      -       |  1h      |
+| Baza podataka                    |      -         |            2h           |     9h        |       -          |     -        |      -       |  1h      |
 | Dijagram razreda                 |       -        |           3h            |     -        |       -          |      -       |      -       |     -    |
 | Dijagram stanja                  |        -       |           -            |     -        |       -          |       -      |        -     |   1h       |
 | Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    1h      |
 | Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     2h    |
 | Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     1h     |
-| Ispitivanje programskog rješenja |      5h         |              3h         |       5h      |       5h          |      2h       |      1h       | 3h     |
+| Ispitivanje programskog rješenja |      5h         |              5h         |       5h      |       5h          |      2h       |      1h       | 3h     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     2h     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    0.5h      |
 | Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       1h    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
-| Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
+| Rad na backendu                  |           -    |            29h           |      -       |          18h       |      -       |     -       |    -     |
 | Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
 | Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      3h      |   1.5h     |
