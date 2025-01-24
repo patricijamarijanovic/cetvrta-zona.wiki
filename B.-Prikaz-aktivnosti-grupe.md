@@ -80,7 +80,7 @@ Drugi dio
 | Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
 | Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      3h      |   1.5h     |
-| Rad na frontendu                 |   45h        |             -           |     15h         |       -     |        18h     |        30h      | -       |
+| Rad na frontendu                 |   40h        |             -           |     15h         |       -     |        18h     |        30h      | -       |
 
 # Dijagram pregleda promjena
 
