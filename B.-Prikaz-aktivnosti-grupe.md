@@ -45,7 +45,12 @@
 
 
 # Plan rada
+*Prvi dio
 ![slika](https://github.com/user-attachments/assets/007314ca-a086-4509-b854-be832f2c500a)
+
+*Drugi dio
+![Online Gantt 20250124](https://github.com/user-attachments/assets/a66724ab-1ea7-48ac-bb83-c191d46c1f14)
+
 
 # Tablica aktivnosti
 
