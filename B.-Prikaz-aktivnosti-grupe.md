@@ -70,7 +70,7 @@ Drugi dio
 | Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    -      |
 | Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     -    |
 | Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     -     |
-| Ispitivanje programskog rješenja |      3h         |              3h         |       5h      |       5h          |      2h       |      2h       | -     |
+| Ispitivanje programskog rješenja |      3h         |              3h         |       5h      |       5h          |      2h       |      1h       | -     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     -     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
@@ -79,8 +79,8 @@ Drugi dio
 | Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
 | Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
-| Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      -       |   1.5h     |
-| Rad na frontendu                 |   20h        |             -           |     15h         |       -     |        18h     |        8h      | -       |
+| Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      3h      |   1.5h     |
+| Rad na frontendu                 |   20h        |             -           |     15h         |       -     |        18h     |        30h      | -       |
 
 # Dijagram pregleda promjena
 
