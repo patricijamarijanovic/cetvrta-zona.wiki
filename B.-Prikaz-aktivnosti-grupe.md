@@ -76,7 +76,7 @@ Drugi dio
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    0.5h      |
 | Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       1h    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
-| Rad na backendu                  |           -    |            29h           |      -       |          18h       |      -       |     -       |    -     |
+| Rad na backendu                  |           -    |            40h           |      -       |          18h       |      -       |     -       |    -     |
 | Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
 | Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      3h      |   1.5h     |
