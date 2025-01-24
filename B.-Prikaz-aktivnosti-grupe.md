@@ -59,23 +59,23 @@
 | Sekvencijski dijagrami           |         -      |           -           |      -       |    0.5h           |        -     |       6h      |    -    |
 | Opis ostalih zahtjeva            |          -     |           -            |      -       |      -           |       -      |      -       |   1h     |
 | Arhitektura i dizajn sustava     |           -    |            -           |     4h        |      -           |      -       |      -       |     -    |
-| Baza podataka                    |      -         |            1h           |     5h        |       -          |     -        |      -       |  1h      |
+| Baza podataka                    |      -         |            1h           |     9h        |       -          |     -        |      -       |  1h      |
 | Dijagram razreda                 |       -        |           3h            |     -        |       -          |      -       |      -       |     -    |
 | Dijagram stanja                  |        -       |           -            |     -        |       -          |       -      |        -     |   -       |
 | Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    -      |
 | Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     -    |
 | Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     -     |
-| Ispitivanje programskog rješenja |      3h         |              3h         |       3h      |       5h          |      2h       |      2h       | -     |
+| Ispitivanje programskog rješenja |      3h         |              3h         |       5h      |       5h          |      2h       |      2h       | -     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     -     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
 | Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       -    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
 | Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
-| Izrada baze podataka             |         -      |             -          |      12h       |         -        |       -      |     -       |   -      |
+| Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
 | Spajanje s bazom podataka        |          -     |           3h            |       1h      |          -       |      -       |     -       |   -      |
 | Izrada prezentacije              |          -    |            -           |      -       |          -       |       -      |      -       |   1.5h     |
-| Rad na frontendu                 |   20h        |             -           |     -         |       -     |        18h     |        8h      | -       |
+| Rad na frontendu                 |   20h        |             -           |     15h         |       -     |        18h     |        8h      | -       |
 
 # Dijagram pregleda promjena
 
