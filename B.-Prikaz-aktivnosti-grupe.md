@@ -70,7 +70,7 @@ Drugi dio
 | Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    1h      |
 | Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     2h    |
 | Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     1h     |
-| Ispitivanje programskog rješenja |      5h         |              3h         |       5h      |       5h          |      2h       |      1h       | -     |
+| Ispitivanje programskog rješenja |      5h         |              3h         |       5h      |       5h          |      2h       |      1h       | 3h     |
 | Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     2h     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
