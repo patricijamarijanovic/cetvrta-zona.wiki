@@ -66,15 +66,15 @@ Drugi dio
 | Arhitektura i dizajn sustava     |           -    |            -           |     4h        |      -           |      -       |      -       |     -    |
 | Baza podataka                    |      -         |            1h           |     9h        |       -          |     -        |      -       |  1h      |
 | Dijagram razreda                 |       -        |           3h            |     -        |       -          |      -       |      -       |     -    |
-| Dijagram stanja                  |        -       |           -            |     -        |       -          |       -      |        -     |   -       |
-| Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    -      |
-| Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     -    |
-| Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     -     |
+| Dijagram stanja                  |        -       |           -            |     -        |       -          |       -      |        -     |   1h       |
+| Dijagram aktivnosti              |       -        |             -          |     -        |       -          |       -      |      -       |    1h      |
+| Dijagram komponenti              |        -       |            -           |      -       |       -          |      -       |        -     |     2h    |
+| Korištene tehnologije i alati    |      -         |             -          |      -       |       -          |       -      |      -       |     1h     |
 | Ispitivanje programskog rješenja |      5h         |              3h         |       5h      |       5h          |      2h       |      1h       | -     |
-| Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     -     |
+| Dijagram razmještaja             |        -       |           -            |      -       |       -          |       -      |      -       |     2h     |
 | Puštanje u pogon                 |         -      |           -            |      -       |         16h       |       -      |     -        |     -    |
 | Dnevnik sastajanja               |          -     |           -            |      3h       |          -       |       -      |     -        |    -      |
-| Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       -    |
+| Popis literature                 |           -    |             -       |      -       |          -       |      -       |       -      |       1h    |
 | Izrada početne stranice          |          -     |          -           |      -       |          -       |       4h      |      -       |     -      |
 | Rad na backendu                  |           -    |            18h           |      -       |          18h       |      -       |     -       |    -     |
 | Izrada baze podataka             |         -      |             -          |      13h       |         -        |       -      |     -       |   -      |
